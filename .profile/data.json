@@ -1,7 +1,7 @@
 {
- "key": "fceb0f32",
+ "key": "d7276073",
  "stars": 2,
- "contributions": 275,
+ "contributions": 198,
  "repos": 3,
  "followers": 2,
  "languages": [
@@ -55,7 +55,7 @@
     "today": false
    },
    {
-    "c": 20,
+    "c": 9,
     "day": 21,
     "today": false
    }
@@ -116,9 +116,13 @@
    {
     "c": 0,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
