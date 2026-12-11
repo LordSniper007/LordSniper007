@@ -1,5 +1,5 @@
 {
- "key": "8303faac",
+ "key": "65c96f6d",
  "stars": 2,
  "contributions": 262,
  "repos": 3,
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
